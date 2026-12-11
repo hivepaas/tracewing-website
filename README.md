@@ -1,6 +1,6 @@
 # tracewing-website
 
-The website of [tracewing](https://github.com/hivepaas/tracewing), at
+The website of [Tracewing](https://github.com/hivepaas/tracewing), at
 [tracewing.app](https://tracewing.app): a landing page built with
 [Astro](https://astro.build), in `landing/`.
 
@@ -12,7 +12,7 @@ yarn lint
 ```
 
 - **Screenshots.** The pictures in `landing/public/shots/` are the app's own, as
-  tracewing's tests draw them with no display attached, written to
+  Tracewing's tests draw them with no display attached, written to
   `target/shots/*.png`, resized to 1600×1000 and saved as WebP. Only ones that
   show no path of the machine they were made on — which rules out most of the
   local-mode shots, whose point is the programs they list by path:
@@ -37,10 +37,10 @@ yarn lint
   from the hero's screenshot and the page's own words. It refuses to write a card
   whose text would run under the screenshot rather than writing a broken one.
 - **Downloads.** `landing/src/data/downloads.ts` names the release's files as
-  tracewing's releases name them: a new release changes `VERSION` only. The
-  names follow the house's convention (packwing's releases) and were checked
-  against tracewing's v0.1.0 release. Four things in that file have to agree with
-  tracewing's release workflow and notes, and its comment lists them: the file
+  Tracewing's releases name them: a new release changes `VERSION` only. The
+  names follow the house's convention (Packwing's releases) and were checked
+  against Tracewing's v0.1.0 release. Four things in that file have to agree with
+  Tracewing's release workflow and notes, and its comment lists them: the file
   names, which Linux packages are built, whether each build is signed (what
   `firstRun` tells the reader), and the oldest glibc the Linux build runs on.
 - **Pricing.** There is no pricing page: what is free and what is paid has not

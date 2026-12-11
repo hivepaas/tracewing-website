@@ -6,6 +6,10 @@ export const HIVEPAAS_URL = 'https://hivepaas.com';
 export const SHELLWING_URL = 'https://shellwing.app';
 export const PACKWING_URL = 'https://packwing.app';
 
+// Where to write about Tracewing: shown in the footer of every page, so
+// anyone reading the site can reach a person without hunting for an address.
+export const SUPPORT_EMAIL = 'support@hivepaas.com';
+
 // Whether /pricing is offered. There is no pricing page yet: what is free and
 // what is paid is not settled, and a price nobody has decided is not something
 // to publish. The features table in the repository carries the tiers it has so
@@ -41,7 +45,7 @@ export const PRODUCT_ID = 'tracewing';
 export const PRODUCTS: Product[] = [
   {
     id: 'shellwing',
-    name: 'shellwing',
+    name: 'Shellwing',
     href: SHELLWING_URL,
     icon: '/products/shellwing.svg',
     tagline: 'SSH client',
@@ -50,7 +54,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'tracewing',
-    name: 'tracewing',
+    name: 'Tracewing',
     href: SITE_URL,
     icon: '/products/tracewing.svg',
     tagline: 'HTTP debugging proxy',
@@ -59,7 +63,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: 'packwing',
-    name: 'packwing',
+    name: 'Packwing',
     href: PACKWING_URL,
     icon: '/products/packwing.svg',
     tagline: 'File archiver',

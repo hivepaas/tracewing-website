@@ -1,10 +1,10 @@
-// What the download section offers: the release's files, named as tracewing's
+// What the download section offers: the release's files, named as Tracewing's
 // release names them. A new release changes VERSION only.
 //
-// The names follow the house's convention, the one packwing's releases use
+// The names follow the house's convention, the one Packwing's releases use
 // (`<app>_<version>_<os>_<arch>.<kind>`, and `<app>_<version>_<arch>.deb`),
-// and were checked against the files of tracewing's v0.1.0 release. Four
-// things here have to agree with tracewing's release workflow
+// and were checked against the files of Tracewing's v0.1.0 release. Four
+// things here have to agree with Tracewing's release workflow
 // (.github/workflows/release.yml) and its notes (docs/releases/):
 //
 //   1. the file names below,
@@ -45,7 +45,7 @@ export interface Os {
   downloads: Download[];
   /** How to install it, in a few steps. */
   steps: string[];
-  /** The first launch: what the system asks, and what tracewing asks. */
+  /** The first launch: what the system asks, and what Tracewing asks. */
   firstRun: string;
   /** Commands to paste, if any. */
   commands?: string;
@@ -89,7 +89,7 @@ export const systems: Os[] = [
     ],
     steps: [
       'Debian or Ubuntu: install the .deb with apt. Fedora: the .rpm with dnf. openSUSE: with zypper.',
-      'Open tracewing. Its proxy listens on 127.0.0.1:9090.',
+      'Open Tracewing. Its proxy listens on 127.0.0.1:9090.',
       'Set up walks through trusting the certificate authority it just made, and through sending this computer’s traffic to it.',
     ],
     firstRun:
@@ -124,7 +124,7 @@ sudo zypper --no-gpg-checks install ./tracewing_${v}_x86_64.rpm`,
       },
     ],
     steps: [
-      'Open the .dmg and drag tracewing into Applications.',
+      'Open the .dmg and drag Tracewing into Applications.',
       'Open it from Applications or Spotlight. Its proxy listens on 127.0.0.1:9090.',
       'Set up walks through trusting the certificate authority it just made, and through sending this Mac’s traffic to it.',
     ],
@@ -150,7 +150,7 @@ sudo zypper --no-gpg-checks install ./tracewing_${v}_x86_64.rpm`,
     ],
     steps: [
       'Run the installer: for everyone, into Program Files (Windows asks for an administrator), or for you alone.',
-      'Start tracewing from the Start menu. Its proxy listens on 127.0.0.1:9090.',
+      'Start Tracewing from the Start menu. Its proxy listens on 127.0.0.1:9090.',
       'Set up walks through trusting the certificate authority it just made, and through sending this computer’s traffic to it.',
     ],
     firstRun:

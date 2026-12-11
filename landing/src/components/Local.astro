@@ -6,7 +6,7 @@
 // The split drawn below is the design decision, not a diagram of the wiring.
 // The operating system routes by destination, and no route can say "this
 // program", so what arrives at the adapter is every connection leaving this
-// machine; which programs to keep is then a filter tracewing applies to what
+// machine; which programs to keep is then a filter Tracewing applies to what
 // is already its own. Saying only "it captures a program" would leave a
 // reader to assume the rest was captured too and merely hidden.
 import { CAPTURING_DOC_URL } from '../data/site';
@@ -21,7 +21,7 @@ import { CAPTURING_DOC_URL } from '../data/site';
         A Go binary, a Java program, an installer, a service, an Electron app
         with a network stack of its own: plenty of programs never look at a
         proxy setting, and no amount of setting one will bring them through. So
-        tracewing stops asking them, and has the operating system hand their
+        Tracewing stops asking them, and has the operating system hand their
         connections over instead.
       </p>
     </div>
@@ -32,7 +32,7 @@ import { CAPTURING_DOC_URL } from '../data/site';
           <li>
             <strong>Nothing is told anything.</strong> On macOS a network extension
             takes the flows of the apps you chose. On Windows and Linux an adapter
-            of tracewing's own, and routes into it, take this machine's traffic. One
+            of Tracewing's own, and routes into it, take this machine's traffic. One
             tab and one answer cover both; which machinery is underneath is what nobody
             should have to know.
           </li>
@@ -66,7 +66,7 @@ import { CAPTURING_DOC_URL } from '../data/site';
 
       <div class="split" role="group" aria-label="What the adapter does with each connection">
         <p class="split-top">
-          Everything this machine sends arrives at tracewing's own adapter
+          Everything this machine sends arrives at Tracewing's own adapter
         </p>
         <div class="split-lanes">
           <article class="lane lane-kept">
@@ -74,7 +74,7 @@ import { CAPTURING_DOC_URL } from '../data/site';
             <h3 class="lane-title">The programs you chose</h3>
             <p class="lane-text">
               Decrypted, recorded, paused on a breakpoint, changed by a rule —
-              everything the rest of tracewing does.
+              everything the rest of Tracewing does.
             </p>
           </article>
           <article class="lane lane-passed">
@@ -100,7 +100,7 @@ import { CAPTURING_DOC_URL } from '../data/site';
       />
       <figcaption>
         Settings › Capture, where every way in has a tab of its own. Each one
-        says what it catches, what it does not, and what has to trust tracewing.
+        says what it catches, what it does not, and what has to trust Tracewing.
       </figcaption>
     </figure>
   </div>

@@ -25,7 +25,7 @@ export const faq: Question[] = [
   {
     question: 'How does it update?',
     answer:
-      'Once a day it asks GitHub whether there is a newer version: one request, with nothing of yours in it. The list of releases is signed twice, with Ed25519 and ML-DSA-65, and each file is checked against its SHA-256 before it is used. On Windows and macOS a new version installs in one click, as tracewing quits; with a .deb or .rpm it shows the commands to run. Settings › About turns the daily look off.',
+      'Once a day it asks GitHub whether there is a newer version: one request, with nothing of yours in it. The list of releases is signed twice, with Ed25519 and ML-DSA-65, and each file is checked against its SHA-256 before it is used. On Windows and macOS a new version installs in one click, as Tracewing quits; with a .deb or .rpm it shows the commands to run. Settings › About turns the daily look off.',
   },
   {
     question: 'Is it an Electron app?',

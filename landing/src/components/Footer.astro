@@ -11,6 +11,7 @@ import {
   PRODUCT_ID,
   PRODUCTS,
   SCRIPTS_DOC_URL,
+  SUPPORT_EMAIL,
 } from '../data/site';
 
 const year = new Date().getFullYear();
@@ -20,7 +21,7 @@ const others = PRODUCTS.filter((product) => product.id !== PRODUCT_ID);
 
 const columns = [
   {
-    title: 'tracewing',
+    title: 'Tracewing',
     links: [
       { text: 'What it does', href: '/#what' },
       { text: 'Measured', href: '/#measured' },
@@ -83,8 +84,9 @@ const columns = [
       }
     </div>
     <p class="footer-note">
-      © {year} HivePaaS · tracewing runs on your machine. All it sends is a daily
-      look at GitHub for a new version.
+      © {year} HivePaaS · Tracewing runs on your machine. All it sends is a daily
+      look at GitHub for a new version. Questions, or something broken? Write to{' '}
+      <a class="footer-mail" href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>.
     </p>
   </div>
 </footer>
@@ -149,5 +151,15 @@ const columns = [
     padding-top: 1.5rem;
     color: var(--text-muted);
     font-size: 0.8125rem;
+  }
+
+  .footer-mail {
+    color: var(--text-secondary);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  .footer-mail:hover {
+    color: var(--text-primary);
   }
 </style>

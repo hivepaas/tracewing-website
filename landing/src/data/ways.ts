@@ -1,4 +1,4 @@
-// ways.ts - the ways traffic reaches tracewing, and Set up's question over
+// ways.ts - the ways traffic reaches Tracewing, and Set up's question over
 // them.
 //
 // This is the app's own wiring, not a story told about it. Keep it in step
@@ -50,7 +50,7 @@ export const WAYS: Way[] = [
     id: 'browser',
     name: 'A browser',
     takes:
-      "Chrome, Edge, Brave, Opera, Chromium and Firefox, started in a profile of tracewing's own beside the one you work in. Nothing else on the computer changes.",
+      "Chrome, Edge, Brave, Opera, Chromium and Firefox, started in a profile of Tracewing's own beside the one you work in. Nothing else on the computer changes.",
     leaves:
       'Safari, which has no such profile and comes through the system proxy.',
     icon: 'browser',
@@ -68,7 +68,7 @@ export const WAYS: Way[] = [
     id: 'other-devices',
     name: 'Other devices',
     takes:
-      "A phone, a tablet or another computer told the proxy by hand: a QR code carries the address and tracewing's own certificate. Android emulators and the iOS simulators are set up in one step.",
+      "A phone, a tablet or another computer told the proxy by hand: a QR code carries the address and Tracewing's own certificate. Android emulators and the iOS simulators are set up in one step.",
     leaves:
       'Apps that pin their own certificates, which trust nothing new by design.',
     icon: 'phone',
